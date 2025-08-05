@@ -1,0 +1,83 @@
+/* Reset default margins and paddings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #333;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* Header */
+h1 {
+    color: #0d47a1;
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #1565c0;
+    font-size: 2rem;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+h3 {
+    color: #1976d2;
+    font-size: 1.5rem;
+    margin-top: 20px;
+}
+
+/* Paragraphs */
+p {
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+/* Image */
+img {
+    border-radius: 10px;
+    border: 3px solid #1976d2;
+    margin-bottom: 20px;
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Lists */
+ul, ol {
+    margin-left: 25px;
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Link Styling */
+a {
+    color: #0d47a1;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Optional: Add some spacing */
+body {
+    max-width: 800px;
+    margin: auto;
+    background-color: white;
+    padding: 40px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+}
